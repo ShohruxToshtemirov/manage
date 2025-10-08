@@ -1,0 +1,747 @@
+$text: #242D52;
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-image: url(../img/div-bg-image.png);
+    background-position: 0 1064px;
+    background-repeat: no-repeat;
+}
+
+.top-big-container {
+    display: flex;
+    justify-content: space-around;
+    flex-direction: column;
+    align-items: center;
+    background-image: url(../img/bg-img.png);
+    background-repeat: no-repeat;
+    background-position: top right;
+    width: 100%;
+    height: 800px;
+
+    .header {
+
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        margin: 0 auto;
+        max-width: 1110px;
+        width: 100%;
+        height: 44px;
+
+        .menu {
+            display: none;
+        }
+
+        .first-ul {
+
+            transition: all 0.3s ease;
+            display: flex;
+            justify-content: space-between;
+            width: 90%;
+            max-width: 398px;
+            list-style: none;
+
+            li {
+
+                transition: all 0.3s ease;
+                cursor: pointer;
+                font-weight: 500;
+                font-size: 13px;
+                line-height: 100%;
+                letter-spacing: 0px;
+                color: #242D52;
+
+                &:hover {
+                    opacity: 50%;
+                    transition: all 0.3s ease;
+                }
+            }
+        }
+
+    }
+
+    .bring-everyone {
+        margin-bottom: 50px;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        max-width: 1110px;
+        width: 100%;
+
+        .text-of-bring {
+
+            max-width: 445px;
+            width: 100%;
+
+            h1 {
+
+                font-family: "Be Vietnam Pro", sans-serif;
+                font-weight: 600;
+                font-size: 56px;
+                line-height: 64px;
+                letter-spacing: -2px;
+                color: $text;
+                margin-bottom: 16px;
+            }
+
+            .manage-text {
+                max-width: 350px;
+                opacity: 50.25%;
+                font-weight: 400;
+                font-size: 16px;
+                line-height: 26px;
+                letter-spacing: 0px;
+                color: $text;
+                margin-bottom: 40px;
+            }
+        }
+
+        .everything {
+            max-width: 540px;
+            width: 50%;
+        }
+    }
+}
+
+.whats-wrong {
+    display: flex;
+    justify-content: space-between;
+    margin: 0 auto;
+    max-width: 1110px;
+    width: 100%;
+    margin-bottom: 136px;
+
+    .left-text {
+        max-width: 445px;
+        width: 100%;
+
+        h2 {
+            font-weight: 700;
+            font-size: 40px;
+            line-height: 44px;
+            letter-spacing: -0.71px;
+            color: $text;
+            margin-bottom: 24px;
+        }
+
+        .after-left-text {
+            max-width: 350px;
+            width: 100%;
+            font-weight: 400;
+            font-size: 16px;
+            line-height: 26px;
+            letter-spacing: 0px;
+            color: $text;
+            opacity: 50%;
+        }
+    }
+
+    .second-ul {
+        display: flex;
+        justify-content: space-between;
+        flex-direction: column;
+        list-style: none;
+        max-width: 540px;
+        width: 100%;
+        height: 536px;
+
+        li {
+            max-width: inherit;
+            margin-bottom: 10px;
+
+            .number-and-text {
+                display: flex;
+                align-items: center;
+                max-width: 380px;
+                width: 100%;
+                margin-bottom: 12px;
+                gap: 28px;
+                border-top-left-radius: 60px;
+                border-bottom-left-radius: 60px;
+
+                .number {
+                    display: flex;
+                    align-items: center;
+                    justify-content: center;
+                    width: 67px;
+                    height: 39px;
+                    background: #F3603C;
+                    border-radius: 39px;
+                    color: #fff;
+                    font-weight: 700;
+                    font-size: 16px;
+                    line-height: 100%;
+                    letter-spacing: -0.29px;
+                    text-align: center;
+                }
+
+                .text-after-num {
+                    font-weight: 700;
+                    font-size: 16px;
+                    line-height: 100%;
+                    letter-spacing: -0.29px;
+                    color: $text;
+                }
+            }
+
+            .long-text {
+                margin-left: 94px;
+                opacity: 50%;
+                max-width: 445px;
+                font-weight: 400;
+                font-size: 15.8px;
+                line-height: 26px;
+                letter-spacing: 0px;
+                color: $text;
+            }
+        }
+    }
+}
+
+.what-they-said {
+    display: flex;
+    flex-direction: column;
+    margin: 0 auto;
+    max-width: 1680px;
+    width: 100%;
+
+    h3 {
+        font-weight: 700;
+        font-size: 40px;
+        line-height: 44px;
+        letter-spacing: -0.71px;
+        text-align: center;
+        margin-bottom: 114px;
+        color: #242D52;
+    }
+
+    .cards {
+        display: flex;
+        justify-content: space-between;
+        max-width: inherit;
+        width: 100%;
+        margin-bottom: 48px;
+
+        .card1 {
+            display: flex;
+            flex-direction: column;
+            border-radius: 10px;
+            max-width: 540px;
+            width: 100%;
+            height: 220px;
+            background: #FAFAFA;
+
+            .avatars {
+                transform: translateY(-40px);
+                margin: 0 auto;
+                max-width: 72px;
+                width: 50%;
+            }
+
+            .name {
+                margin-bottom: 19px;
+                font-weight: 700;
+                font-size: 16px;
+                line-height: 100%;
+                letter-spacing: -0.29px;
+                text-align: center;
+                color: $text;
+            }
+
+            .they-said {
+                margin: 0 auto;
+                font-weight: 400;
+                font-size: 16px;
+                line-height: 26px;
+                letter-spacing: 0px;
+                text-align: center;
+                opacity: 50%;
+                color: #242D52;
+                max-width: 463px;
+            }
+        }
+
+        .card {
+            display: flex;
+            flex-direction: column;
+            border-radius: 10px;
+            max-width: 540px;
+            width: 100%;
+            height: 220px;
+            background: #FAFAFA;
+
+            .avatars {
+                transform: translateY(-40px);
+                margin: 0 auto;
+                max-width: 72px;
+                width: 50%;
+            }
+
+            .name {
+                margin-bottom: 19px;
+                font-weight: 700;
+                font-size: 16px;
+                line-height: 100%;
+                letter-spacing: -0.29px;
+                text-align: center;
+                color: $text;
+            }
+
+            .they-said {
+                margin: 0 auto;
+                font-weight: 400;
+                font-size: 16px;
+                line-height: 26px;
+                letter-spacing: 0px;
+                text-align: center;
+                opacity: 50%;
+                color: #242D52;
+                max-width: 463px;
+            }
+        }
+    }
+
+    .designe {
+        display: none;
+        justify-content: space-between;
+        margin: 0 auto;
+        width: 43px;
+        height: 7px;
+        opacity: 1;
+        border-radius: 3.5px;
+        border-width: 1px;
+
+        .cicrle {
+            transition: all 0.3s ease;
+            cursor: pointer;
+            width: 7px;
+            height: 7px;
+            border-radius: 50%;
+            border: 1px solid #F3603C;
+
+            &:focus {
+                transition: all 0.3s ease;
+                background: #F3603C;
+                box-shadow: 0px 0px 10px 3px #ff7e68;
+            }
+        }
+    }
+
+    button {
+        margin: 0 auto;
+    }
+}
+
+.before-footer {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    height: 220px;
+    background-image: url(../img/top_footer.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+    margin-top: 180px;
+
+    .inside-of-bf-footer {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        max-width: 1114px;
+        width: 100%;
+
+        h4 {
+            max-width: 480px;
+            font-weight: 600;
+            font-size: 40px;
+            line-height: 44px;
+            color: #fff;
+        }
+
+        .reverse-btn {
+            transition: all 0.3s ease;
+            cursor: pointer;
+            border: none;
+            outline: none;
+            width: 137px;
+            height: 44px;
+            opacity: 1;
+            border-radius: 22px;
+            background: #fff;
+            box-shadow: 0px 15px 15px -10px #DB5943;
+            font-family: "Be Vietnam Pro", sans-serif;
+            font-weight: 700;
+            font-size: 13px;
+            line-height: 100%;
+            letter-spacing: 0px;
+            color: #F3603C;
+
+            &:hover {
+                transition: all 0.3s ease;
+                color: #f3613c83;
+            }
+        }
+    }
+}
+
+.footer {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    height: 250px;
+    background: #1D1E25;
+
+    .inside-of-footer {
+        display: flex;
+        justify-content: space-between;
+        max-width: 1104px;
+        width: 100%;
+        .year1{
+                display: none;
+                font-weight: 400;
+                font-size: 13px;
+                line-height: 100%;
+                letter-spacing: -0.2px;
+                text-align: right;
+                color: #fff;
+                opacity: 50%;
+                max-width: 255px;
+                width: 90%;
+            }
+        .logo-and-icons {
+            max-width: 154px;
+            width: 100%;
+            height: 127px;
+
+            .light-logo {
+                margin-bottom: 75px;
+            }
+
+            .icons {
+                font-size: 20px;
+                max-width: 154px;
+                width: 100%;
+                display: flex;
+                justify-content: space-between;
+                color: #fff;
+
+                i {
+                    transition: all 0.3s ease;
+                    cursor: pointer;
+
+                    &:hover {
+                        transition: all 0.3s ease;
+                        color: #F3603C;
+                    }
+                }
+            }
+        }
+
+        .two-ulls {
+            display: flex;
+            justify-content: space-between;
+            max-width: 400px;
+            width: 100%;
+
+            .end-ul {
+                list-style: none;
+                max-width: 110px;
+                width: 100%;
+                height: 127px;
+                color: #fff;
+
+                li {
+                    margin-bottom: 22px;
+                    transition: all 0.3s ease;
+                    cursor: pointer;
+                    font-weight: 400;
+                    font-size: 15px;
+                    line-height: 100%;
+                    letter-spacing: -0.23px;
+
+                    &:hover {
+                        transition: all 0.3s ease;
+                        color: #F3603C;
+                    }
+                }
+            }
+        }
+
+        form {
+            display: flex;
+            max-width: 274px;
+            gap: 8px;
+            flex-wrap: wrap;
+            width: 100%;
+
+            input {
+                border-radius: 22px;
+                padding-left: 16px;
+                outline: none;
+                border: none;
+                max-width: 200px;
+                width: 100%;
+                height: 44px;
+
+                &::placeholder {
+                    font-weight: 400;
+                    font-size: 13px;
+                    line-height: 100%;
+                    letter-spacing: -0.1px;
+                }
+            }
+
+            .input-button {
+                width: 64px;
+                height: 44px;
+                box-shadow: none;
+            }
+
+            .year {
+                transform: translateY(30px) translateX(14px);
+                font-weight: 400;
+                font-size: 13px;
+                line-height: 100%;
+                letter-spacing: -0.2px;
+                text-align: right;
+                color: #fff;
+                opacity: 50%;
+                max-width: 255px;
+                width: 90%;
+            }
+        }
+        
+    }
+}
+
+button {
+    transition: all 0.3s ease;
+    cursor: pointer;
+    border: none;
+    outline: none;
+    width: 137px;
+    height: 44px;
+    opacity: 1;
+    border-radius: 22px;
+    background: #F3603C;
+    box-shadow: 0px 15px 15px -10px #FF9F8E;
+    font-family: "Be Vietnam Pro", sans-serif;
+    font-weight: 700;
+    font-size: 13px;
+    line-height: 100%;
+    letter-spacing: 0px;
+    color: #FCF6F5;
+
+    &:hover {
+        transition: all 0.3s ease;
+        background: #F98F75;
+    }
+}
+
+@media (max-width:426px) {
+    body {
+        background-image: url(../img/bg-img-media.png);
+        background-position: 260px 500px;
+    }
+
+    .top-big-container {
+        background-size: 320px 320px;
+        margin-bottom: 20px;
+
+        .header {
+            .manage-dark {
+                width: 110px;
+                height: 18px;
+            }
+
+            .first-ul {
+                display: none;
+            }
+
+            .first-buttton {
+                display: none;
+            }
+
+            .menu {
+                display: flex;
+            }
+        }
+
+        .bring-everyone {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-wrap: wrap-reverse;
+
+            .everything {
+                max-width: 318px;
+                width: 90%;
+            }
+
+            .text-of-bring {
+                display: flex;
+                flex-direction: column;
+                align-items: center;
+
+                h1 {
+                    font-size: 41px;
+                    text-align: center;
+                }
+
+                .manage-text {
+                    font-size: 17px;
+                    text-align: center;
+                }
+
+                .second-button {
+                    margin: 0 auto;
+                }
+            }
+        }
+    }
+
+    .whats-wrong {
+        flex-wrap: wrap;
+
+        .left-text {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+
+            h2 {
+                max-width: 332px;
+                width: 100%;
+                font-size: 31px;
+                text-align: center;
+            }
+
+            .after-left-text {
+                font-size: 15px;
+                max-width: 323px;
+                width: 100%;
+                text-align: center;
+            }
+        }
+
+        .second-ul {
+            max-width: 359px;
+            width: 100%;
+
+            li {
+                .number-and-text {
+                    width: 100%;
+                    background-color: #FFF0EC;
+                }
+
+                .long-text {
+                    line-height: 28px;
+                    max-width: 345px;
+                    width: 90%;
+                    margin-left: 0;
+                }
+            }
+
+        }
+    }
+
+    .what-they-said {
+        h3 {
+            font-size: 32px;
+        }
+        .cards{
+            display: flex;
+            justify-content: center;
+            .card1{
+                height: 248px;
+                max-width: 340px;
+                width: 100%;
+            }
+            .card{
+                display: none;
+            }
+        }
+        .diddy{
+                display: none;
+            }
+            .designe{
+                display: flex;
+            }
+    }
+    .before-footer{
+        background-size: cover;
+        height: 405px;
+        .inside-of-bf-footer{
+            align-items: center;
+            justify-content: center;
+            flex-wrap: wrap;
+            h4{
+                text-align: center;
+                max-width: 331px;
+                width: 100%;
+                font-size: 40px;
+                margin-bottom: 29px;
+            }
+        }
+    }
+    .footer{
+        height: 537px;
+        .inside-of-footer{
+            margin: 0 auto;
+            height: 450px;
+            justify-content: center;
+            flex-wrap: wrap-reverse;
+            .yaer1{
+                display: flex;
+            }
+            .logo-and-icons{
+                display: flex;
+                flex-direction: column-reverse;
+                width: 296px;
+                margin-bottom: -40px;
+                .icons{
+                    display: flex;
+                    gap: 34px;
+                    justify-content: space-between;
+                    width: 296px;
+                    transform: translateX(-65px);
+                    margin-bottom: 40px;
+                    font-size: 32px;
+                }
+            }
+            .two-ulls{
+                max-width:250px;
+                width: 100%;
+                margin-bottom: 100px;
+                .end-ul{
+                    li{
+                        font-size: 15px;
+                    }
+                }
+            }
+            form{
+                max-width: 327px;
+                width: 100%;
+                margin-bottom: 40px;
+                input{
+                    max-width: 239px;
+                    width: 100%;
+                }
+                .input-button{
+                    max-width: 80px;
+                    width: 100%;
+                }
+                .year{
+                display: none;
+            }
+            }
+            
+            
+        }
+    }
+}

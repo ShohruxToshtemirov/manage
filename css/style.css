@@ -1,0 +1,662 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-image: url(../img/div-bg-image.png);
+  background-position: 0 1064px;
+  background-repeat: no-repeat;
+}
+
+.top-big-container {
+  display: flex;
+  justify-content: space-around;
+  flex-direction: column;
+  align-items: center;
+  background-image: url(../img/bg-img.png);
+  background-repeat: no-repeat;
+  background-position: top right;
+  width: 100%;
+  height: 800px;
+}
+.top-big-container .header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin: 0 auto;
+  max-width: 1110px;
+  width: 100%;
+  height: 44px;
+}
+.top-big-container .header .menu {
+  display: none;
+}
+.top-big-container .header .first-ul {
+  transition: all 0.3s ease;
+  display: flex;
+  justify-content: space-between;
+  width: 90%;
+  max-width: 398px;
+  list-style: none;
+}
+.top-big-container .header .first-ul li {
+  transition: all 0.3s ease;
+  cursor: pointer;
+  font-weight: 500;
+  font-size: 13px;
+  line-height: 100%;
+  letter-spacing: 0px;
+  color: #242D52;
+}
+.top-big-container .header .first-ul li:hover {
+  opacity: 50%;
+  transition: all 0.3s ease;
+}
+.top-big-container .bring-everyone {
+  margin-bottom: 50px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  max-width: 1110px;
+  width: 100%;
+}
+.top-big-container .bring-everyone .text-of-bring {
+  max-width: 445px;
+  width: 100%;
+}
+.top-big-container .bring-everyone .text-of-bring h1 {
+  font-family: "Be Vietnam Pro", sans-serif;
+  font-weight: 600;
+  font-size: 56px;
+  line-height: 64px;
+  letter-spacing: -2px;
+  color: #242D52;
+  margin-bottom: 16px;
+}
+.top-big-container .bring-everyone .text-of-bring .manage-text {
+  max-width: 350px;
+  opacity: 50.25%;
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 26px;
+  letter-spacing: 0px;
+  color: #242D52;
+  margin-bottom: 40px;
+}
+.top-big-container .bring-everyone .everything {
+  max-width: 540px;
+  width: 50%;
+}
+
+.whats-wrong {
+  display: flex;
+  justify-content: space-between;
+  margin: 0 auto;
+  max-width: 1110px;
+  width: 100%;
+  margin-bottom: 136px;
+}
+.whats-wrong .left-text {
+  max-width: 445px;
+  width: 100%;
+}
+.whats-wrong .left-text h2 {
+  font-weight: 700;
+  font-size: 40px;
+  line-height: 44px;
+  letter-spacing: -0.71px;
+  color: #242D52;
+  margin-bottom: 24px;
+}
+.whats-wrong .left-text .after-left-text {
+  max-width: 350px;
+  width: 100%;
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 26px;
+  letter-spacing: 0px;
+  color: #242D52;
+  opacity: 50%;
+}
+.whats-wrong .second-ul {
+  display: flex;
+  justify-content: space-between;
+  flex-direction: column;
+  list-style: none;
+  max-width: 540px;
+  width: 100%;
+  height: 536px;
+}
+.whats-wrong .second-ul li {
+  max-width: inherit;
+  margin-bottom: 10px;
+}
+.whats-wrong .second-ul li .number-and-text {
+  display: flex;
+  align-items: center;
+  max-width: 380px;
+  width: 100%;
+  margin-bottom: 12px;
+  gap: 28px;
+  border-top-left-radius: 60px;
+  border-bottom-left-radius: 60px;
+}
+.whats-wrong .second-ul li .number-and-text .number {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 67px;
+  height: 39px;
+  background: #F3603C;
+  border-radius: 39px;
+  color: #fff;
+  font-weight: 700;
+  font-size: 16px;
+  line-height: 100%;
+  letter-spacing: -0.29px;
+  text-align: center;
+}
+.whats-wrong .second-ul li .number-and-text .text-after-num {
+  font-weight: 700;
+  font-size: 16px;
+  line-height: 100%;
+  letter-spacing: -0.29px;
+  color: #242D52;
+}
+.whats-wrong .second-ul li .long-text {
+  margin-left: 94px;
+  opacity: 50%;
+  max-width: 445px;
+  font-weight: 400;
+  font-size: 15.8px;
+  line-height: 26px;
+  letter-spacing: 0px;
+  color: #242D52;
+}
+
+.what-they-said {
+  display: flex;
+  flex-direction: column;
+  margin: 0 auto;
+  max-width: 1680px;
+  width: 100%;
+}
+.what-they-said h3 {
+  font-weight: 700;
+  font-size: 40px;
+  line-height: 44px;
+  letter-spacing: -0.71px;
+  text-align: center;
+  margin-bottom: 114px;
+  color: #242D52;
+}
+.what-they-said .cards {
+  display: flex;
+  justify-content: space-between;
+  max-width: inherit;
+  width: 100%;
+  margin-bottom: 48px;
+}
+.what-they-said .cards .card1 {
+  display: flex;
+  flex-direction: column;
+  border-radius: 10px;
+  max-width: 540px;
+  width: 100%;
+  height: 220px;
+  background: #FAFAFA;
+}
+.what-they-said .cards .card1 .avatars {
+  transform: translateY(-40px);
+  margin: 0 auto;
+  max-width: 72px;
+  width: 50%;
+}
+.what-they-said .cards .card1 .name {
+  margin-bottom: 19px;
+  font-weight: 700;
+  font-size: 16px;
+  line-height: 100%;
+  letter-spacing: -0.29px;
+  text-align: center;
+  color: #242D52;
+}
+.what-they-said .cards .card1 .they-said {
+  margin: 0 auto;
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 26px;
+  letter-spacing: 0px;
+  text-align: center;
+  opacity: 50%;
+  color: #242D52;
+  max-width: 463px;
+}
+.what-they-said .cards .card {
+  display: flex;
+  flex-direction: column;
+  border-radius: 10px;
+  max-width: 540px;
+  width: 100%;
+  height: 220px;
+  background: #FAFAFA;
+}
+.what-they-said .cards .card .avatars {
+  transform: translateY(-40px);
+  margin: 0 auto;
+  max-width: 72px;
+  width: 50%;
+}
+.what-they-said .cards .card .name {
+  margin-bottom: 19px;
+  font-weight: 700;
+  font-size: 16px;
+  line-height: 100%;
+  letter-spacing: -0.29px;
+  text-align: center;
+  color: #242D52;
+}
+.what-they-said .cards .card .they-said {
+  margin: 0 auto;
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 26px;
+  letter-spacing: 0px;
+  text-align: center;
+  opacity: 50%;
+  color: #242D52;
+  max-width: 463px;
+}
+.what-they-said .designe {
+  display: none;
+  justify-content: space-between;
+  margin: 0 auto;
+  width: 43px;
+  height: 7px;
+  opacity: 1;
+  border-radius: 3.5px;
+  border-width: 1px;
+}
+.what-they-said .designe .cicrle {
+  transition: all 0.3s ease;
+  cursor: pointer;
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  border: 1px solid #F3603C;
+}
+.what-they-said .designe .cicrle:focus {
+  transition: all 0.3s ease;
+  background: #F3603C;
+  box-shadow: 0px 0px 10px 3px #ff7e68;
+}
+.what-they-said button {
+  margin: 0 auto;
+}
+
+.before-footer {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  height: 220px;
+  background-image: url(../img/top_footer.png);
+  background-repeat: no-repeat;
+  background-size: cover;
+  margin-top: 180px;
+}
+.before-footer .inside-of-bf-footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  max-width: 1114px;
+  width: 100%;
+}
+.before-footer .inside-of-bf-footer h4 {
+  max-width: 480px;
+  font-weight: 600;
+  font-size: 40px;
+  line-height: 44px;
+  color: #fff;
+}
+.before-footer .inside-of-bf-footer .reverse-btn {
+  transition: all 0.3s ease;
+  cursor: pointer;
+  border: none;
+  outline: none;
+  width: 137px;
+  height: 44px;
+  opacity: 1;
+  border-radius: 22px;
+  background: #fff;
+  box-shadow: 0px 15px 15px -10px #DB5943;
+  font-family: "Be Vietnam Pro", sans-serif;
+  font-weight: 700;
+  font-size: 13px;
+  line-height: 100%;
+  letter-spacing: 0px;
+  color: #F3603C;
+}
+.before-footer .inside-of-bf-footer .reverse-btn:hover {
+  transition: all 0.3s ease;
+  color: rgba(243, 97, 60, 0.5137254902);
+}
+
+.footer {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  height: 250px;
+  background: #1D1E25;
+}
+.footer .inside-of-footer {
+  display: flex;
+  justify-content: space-between;
+  max-width: 1104px;
+  width: 100%;
+}
+.footer .inside-of-footer .year1 {
+  display: none;
+  font-weight: 400;
+  font-size: 13px;
+  line-height: 100%;
+  letter-spacing: -0.2px;
+  text-align: right;
+  color: #fff;
+  opacity: 50%;
+  max-width: 255px;
+  width: 90%;
+}
+.footer .inside-of-footer .logo-and-icons {
+  max-width: 154px;
+  width: 100%;
+  height: 127px;
+}
+.footer .inside-of-footer .logo-and-icons .light-logo {
+  margin-bottom: 75px;
+}
+.footer .inside-of-footer .logo-and-icons .icons {
+  font-size: 20px;
+  max-width: 154px;
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  color: #fff;
+}
+.footer .inside-of-footer .logo-and-icons .icons i {
+  transition: all 0.3s ease;
+  cursor: pointer;
+}
+.footer .inside-of-footer .logo-and-icons .icons i:hover {
+  transition: all 0.3s ease;
+  color: #F3603C;
+}
+.footer .inside-of-footer .two-ulls {
+  display: flex;
+  justify-content: space-between;
+  max-width: 400px;
+  width: 100%;
+}
+.footer .inside-of-footer .two-ulls .end-ul {
+  list-style: none;
+  max-width: 110px;
+  width: 100%;
+  height: 127px;
+  color: #fff;
+}
+.footer .inside-of-footer .two-ulls .end-ul li {
+  margin-bottom: 22px;
+  transition: all 0.3s ease;
+  cursor: pointer;
+  font-weight: 400;
+  font-size: 15px;
+  line-height: 100%;
+  letter-spacing: -0.23px;
+}
+.footer .inside-of-footer .two-ulls .end-ul li:hover {
+  transition: all 0.3s ease;
+  color: #F3603C;
+}
+.footer .inside-of-footer form {
+  display: flex;
+  max-width: 274px;
+  gap: 8px;
+  flex-wrap: wrap;
+  width: 100%;
+}
+.footer .inside-of-footer form input {
+  border-radius: 22px;
+  padding-left: 16px;
+  outline: none;
+  border: none;
+  max-width: 200px;
+  width: 100%;
+  height: 44px;
+}
+.footer .inside-of-footer form input::-moz-placeholder {
+  font-weight: 400;
+  font-size: 13px;
+  line-height: 100%;
+  letter-spacing: -0.1px;
+}
+.footer .inside-of-footer form input::placeholder {
+  font-weight: 400;
+  font-size: 13px;
+  line-height: 100%;
+  letter-spacing: -0.1px;
+}
+.footer .inside-of-footer form .input-button {
+  width: 64px;
+  height: 44px;
+  box-shadow: none;
+}
+.footer .inside-of-footer form .year {
+  transform: translateY(30px) translateX(14px);
+  font-weight: 400;
+  font-size: 13px;
+  line-height: 100%;
+  letter-spacing: -0.2px;
+  text-align: right;
+  color: #fff;
+  opacity: 50%;
+  max-width: 255px;
+  width: 90%;
+}
+
+button {
+  transition: all 0.3s ease;
+  cursor: pointer;
+  border: none;
+  outline: none;
+  width: 137px;
+  height: 44px;
+  opacity: 1;
+  border-radius: 22px;
+  background: #F3603C;
+  box-shadow: 0px 15px 15px -10px #FF9F8E;
+  font-family: "Be Vietnam Pro", sans-serif;
+  font-weight: 700;
+  font-size: 13px;
+  line-height: 100%;
+  letter-spacing: 0px;
+  color: #FCF6F5;
+}
+button:hover {
+  transition: all 0.3s ease;
+  background: #F98F75;
+}
+
+@media (max-width: 426px) {
+  body {
+    background-image: url(../img/bg-img-media.png);
+    background-position: 260px 500px;
+  }
+  .top-big-container {
+    background-size: 320px 320px;
+    margin-bottom: 20px;
+  }
+  .top-big-container .header .manage-dark {
+    width: 110px;
+    height: 18px;
+  }
+  .top-big-container .header .first-ul {
+    display: none;
+  }
+  .top-big-container .header .first-buttton {
+    display: none;
+  }
+  .top-big-container .header .menu {
+    display: flex;
+  }
+  .top-big-container .bring-everyone {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap-reverse;
+  }
+  .top-big-container .bring-everyone .everything {
+    max-width: 318px;
+    width: 90%;
+  }
+  .top-big-container .bring-everyone .text-of-bring {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+  .top-big-container .bring-everyone .text-of-bring h1 {
+    font-size: 41px;
+    text-align: center;
+  }
+  .top-big-container .bring-everyone .text-of-bring .manage-text {
+    font-size: 17px;
+    text-align: center;
+  }
+  .top-big-container .bring-everyone .text-of-bring .second-button {
+    margin: 0 auto;
+  }
+  .whats-wrong {
+    flex-wrap: wrap;
+  }
+  .whats-wrong .left-text {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+  .whats-wrong .left-text h2 {
+    max-width: 332px;
+    width: 100%;
+    font-size: 31px;
+    text-align: center;
+  }
+  .whats-wrong .left-text .after-left-text {
+    font-size: 15px;
+    max-width: 323px;
+    width: 100%;
+    text-align: center;
+  }
+  .whats-wrong .second-ul {
+    max-width: 359px;
+    width: 100%;
+  }
+  .whats-wrong .second-ul li .number-and-text {
+    width: 100%;
+    background-color: #FFF0EC;
+  }
+  .whats-wrong .second-ul li .long-text {
+    line-height: 28px;
+    max-width: 345px;
+    width: 90%;
+    margin-left: 0;
+  }
+  .what-they-said h3 {
+    font-size: 32px;
+  }
+  .what-they-said .cards {
+    display: flex;
+    justify-content: center;
+  }
+  .what-they-said .cards .card1 {
+    height: 248px;
+    max-width: 340px;
+    width: 100%;
+  }
+  .what-they-said .cards .card {
+    display: none;
+  }
+  .what-they-said .diddy {
+    display: none;
+  }
+  .what-they-said .designe {
+    display: flex;
+  }
+  .before-footer {
+    background-size: cover;
+    height: 405px;
+  }
+  .before-footer .inside-of-bf-footer {
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+  }
+  .before-footer .inside-of-bf-footer h4 {
+    text-align: center;
+    max-width: 331px;
+    width: 100%;
+    font-size: 40px;
+    margin-bottom: 29px;
+  }
+  .footer {
+    height: 537px;
+  }
+  .footer .inside-of-footer {
+    margin: 0 auto;
+    height: 450px;
+    justify-content: center;
+    flex-wrap: wrap-reverse;
+  }
+  .footer .inside-of-footer .yaer1 {
+    display: flex;
+  }
+  .footer .inside-of-footer .logo-and-icons {
+    display: flex;
+    flex-direction: column-reverse;
+    width: 296px;
+    margin-bottom: -40px;
+  }
+  .footer .inside-of-footer .logo-and-icons .icons {
+    display: flex;
+    gap: 34px;
+    justify-content: space-between;
+    width: 296px;
+    transform: translateX(-65px);
+    margin-bottom: 40px;
+    font-size: 32px;
+  }
+  .footer .inside-of-footer .two-ulls {
+    max-width: 250px;
+    width: 100%;
+    margin-bottom: 100px;
+  }
+  .footer .inside-of-footer .two-ulls .end-ul li {
+    font-size: 15px;
+  }
+  .footer .inside-of-footer form {
+    max-width: 327px;
+    width: 100%;
+    margin-bottom: 40px;
+  }
+  .footer .inside-of-footer form input {
+    max-width: 239px;
+    width: 100%;
+  }
+  .footer .inside-of-footer form .input-button {
+    max-width: 80px;
+    width: 100%;
+  }
+  .footer .inside-of-footer form .year {
+    display: none;
+  }
+}/*# sourceMappingURL=style.css.map */
